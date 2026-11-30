@@ -29,7 +29,7 @@ class TestLoadObj(ctypes.Structure):
 
 ffi = cffi.FFI()
 
-unit_conversion: dict[str, float] = {"mi": 1609.3, "kft": 304.8, "km": 1000.0, "m": 1.0, "ft": 0.3048, "in": 0.0254, "cm": 0.01, "mm": 0.001}
+unit_conversion: dict[str, float] = {"mi": 1609.344, "kft": 304.8, "km": 1000.0, "m": 1.0, "ft": 0.3048, "in": 0.0254, "cm": 0.01, "mm": 0.001}
 
 
 def interp_phasecode(phasecode: str) -> list[str]:

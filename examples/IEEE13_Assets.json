@@ -1405,7 +1405,7 @@
               "IdentifiedObject.name": "645646",
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
-              "Conductor.length": 91.40824,
+              "Conductor.length": 91.41073920000001,
               "ACLineSegment.PerLengthImpedance": "PerLengthPhaseImpedance::'645646'",
               "ConductingEquipment.Terminals": [
                 {
@@ -2541,10 +2541,10 @@
         "WireInfo.material": "WireMaterialKind.other",
         "WireInfo.gmr": 0.00521208,
         "WireInfo.radius": 0.007200899999999999,
-        "WireInfo.rDC20": 0.00024977368067714253,
-        "WireInfo.rAC25": 0.0002547691542906854,
-        "WireInfo.rAC50": 0.0002547691542906854,
-        "WireInfo.rAC75": 0.0002547691542906854,
+        "WireInfo.rDC20": 0.0002497668517816734,
+        "WireInfo.rAC25": 0.0002547621888173069,
+        "WireInfo.rAC50": 0.0002547621888173069,
+        "WireInfo.rAC75": 0.0002547621888173069,
         "WireInfo.ratedCurrent": 260.0,
         "WireInfo.strandCount": 0,
         "WireInfo.coreStrandCount": 0,
@@ -2564,7 +2564,7 @@
         "ConcentricNeutralCableInfo.diameterOverNeutral": 0.032765999999999997,
         "ConcentricNeutralCableInfo.neutralStrandRadius": 0.0008140700000000001,
         "ConcentricNeutralCableInfo.neutralStrandGmr": 0.000633984,
-        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241409308394954,
+        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241156645192077,
         "ConcentricNeutralCableInfo.neutralStrandCount": 13
       },
       "b7ff2cd9-5a6b-42ad-834f-3d92384b1e0d": {
@@ -2574,10 +2574,10 @@
         "WireInfo.material": "WireMaterialKind.other",
         "WireInfo.gmr": 0.00521208,
         "WireInfo.radius": 0.007200899999999999,
-        "WireInfo.rDC20": 0.00024977368067714253,
-        "WireInfo.rAC25": 0.0002547691542906854,
-        "WireInfo.rAC50": 0.0002547691542906854,
-        "WireInfo.rAC75": 0.0002547691542906854,
+        "WireInfo.rDC20": 0.0002497668517816734,
+        "WireInfo.rAC25": 0.0002547621888173069,
+        "WireInfo.rAC50": 0.0002547621888173069,
+        "WireInfo.rAC75": 0.0002547621888173069,
         "WireInfo.ratedCurrent": 260.0,
         "WireInfo.strandCount": 0,
         "WireInfo.coreStrandCount": 0,
@@ -2597,7 +2597,7 @@
         "ConcentricNeutralCableInfo.diameterOverNeutral": 0.032765999999999997,
         "ConcentricNeutralCableInfo.neutralStrandRadius": 0.0008140700000000001,
         "ConcentricNeutralCableInfo.neutralStrandGmr": 0.000633984,
-        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241409308394954,
+        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241156645192077,
         "ConcentricNeutralCableInfo.neutralStrandCount": 13
       },
       "55657fb9-38fd-4298-b7e7-ad34da7a9a08": {
@@ -2607,10 +2607,10 @@
         "WireInfo.material": "WireMaterialKind.other",
         "WireInfo.gmr": 0.00521208,
         "WireInfo.radius": 0.007200899999999999,
-        "WireInfo.rDC20": 0.00024977368067714253,
-        "WireInfo.rAC25": 0.0002547691542906854,
-        "WireInfo.rAC50": 0.0002547691542906854,
-        "WireInfo.rAC75": 0.0002547691542906854,
+        "WireInfo.rDC20": 0.0002497668517816734,
+        "WireInfo.rAC25": 0.0002547621888173069,
+        "WireInfo.rAC50": 0.0002547621888173069,
+        "WireInfo.rAC75": 0.0002547621888173069,
         "WireInfo.ratedCurrent": 260.0,
         "WireInfo.strandCount": 0,
         "WireInfo.coreStrandCount": 0,
@@ -2630,7 +2630,7 @@
         "ConcentricNeutralCableInfo.diameterOverNeutral": 0.032765999999999997,
         "ConcentricNeutralCableInfo.neutralStrandRadius": 0.0008140700000000001,
         "ConcentricNeutralCableInfo.neutralStrandGmr": 0.000633984,
-        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241409308394954,
+        "ConcentricNeutralCableInfo.neutralStrandRDC20": 0.009241156645192077,
         "ConcentricNeutralCableInfo.neutralStrandCount": 13
       },
       "462faeaa-6e14-49f5-954f-588f2bc4ee11": {
@@ -2960,10 +2960,10 @@
         "WireInfo.material": "WireMaterialKind.other",
         "WireInfo.gmr": 0.0033832800000000002,
         "WireInfo.radius": 0.0046736,
-        "WireInfo.rDC20": 0.0005909279762361664,
-        "WireInfo.rAC25": 0.0006027465357608898,
-        "WireInfo.rAC50": 0.0006027465357608898,
-        "WireInfo.rAC75": 0.0006027465357608898,
+        "WireInfo.rDC20": 0.0005909118200688371,
+        "WireInfo.rAC25": 0.0006027300564702139,
+        "WireInfo.rAC50": 0.0006027300564702139,
+        "WireInfo.rAC75": 0.0006027300564702139,
         "WireInfo.ratedCurrent": 165.0,
         "WireInfo.strandCount": 0,
         "WireInfo.coreStrandCount": 0,
@@ -2993,10 +2993,10 @@
         "WireInfo.material": "WireMaterialKind.copper",
         "WireInfo.gmr": 0.0033924240000000002,
         "WireInfo.radius": 0.0046736,
-        "WireInfo.rDC20": 0.00036978688822201345,
-        "WireInfo.rAC25": 0.00037718262598645375,
-        "WireInfo.rAC50": 0.00037718262598645375,
-        "WireInfo.rAC75": 0.00037718262598645375,
+        "WireInfo.rDC20": 0.0003697767781255507,
+        "WireInfo.rAC25": 0.0003771723136880617,
+        "WireInfo.rAC50": 0.0003771723136880617,
+        "WireInfo.rAC75": 0.0003771723136880617,
         "WireInfo.ratedCurrent": 100.0,
         "WireInfo.strandCount": 0,
         "WireInfo.coreStrandCount": 0,
@@ -3236,25 +3236,25 @@
               "Ravens.cimObjectType": "PhaseImpedanceData",
               "PhaseImpedanceData.row": 2,
               "PhaseImpedanceData.column": 2,
-              "PhaseImpedanceData.r": 0.0008260734480830174,
-              "PhaseImpedanceData.x": 0.0008370720188902007,
-              "PhaseImpedanceData.b": 6.559219111453243e-10
+              "PhaseImpedanceData.r": 0.0008260508629603117,
+              "PhaseImpedanceData.x": 0.0008370491330629126,
+              "PhaseImpedanceData.b": 6.559039780222067e-10
             },
             {
               "Ravens.cimObjectType": "PhaseImpedanceData",
               "PhaseImpedanceData.row": 2,
               "PhaseImpedanceData.column": 1,
-              "PhaseImpedanceData.r": 0.00012837879823525758,
-              "PhaseImpedanceData.x": 0.00028527931398744796,
-              "PhaseImpedanceData.b": -1.405546952454266e-10
+              "PhaseImpedanceData.r": 0.00012837528831623318,
+              "PhaseImpedanceData.x": 0.00028527151435616,
+              "PhaseImpedanceData.b": -1.4055085243333e-10
             },
             {
               "Ravens.cimObjectType": "PhaseImpedanceData",
               "PhaseImpedanceData.row": 1,
               "PhaseImpedanceData.column": 1,
-              "PhaseImpedanceData.r": 0.0008225936742683155,
-              "PhaseImpedanceData.x": 0.0008431616230659293,
-              "PhaseImpedanceData.b": 6.559219111453243e-10
+              "PhaseImpedanceData.r": 0.0008225711842837827,
+              "PhaseImpedanceData.x": 0.0008431385707468384,
+              "PhaseImpedanceData.b": 6.559039780222067e-10
             }
           ]
         }

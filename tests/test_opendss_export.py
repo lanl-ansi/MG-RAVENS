@@ -113,4 +113,6 @@ def test_ieee13_example_json_template():
                 if phase["ACLineSegmentPhase.phase"] == "SinglePhaseKind.N"}
     assert len(neutrals) == 9
     assert neutrals["684652"]["PowerSystemResource.AssetDatasheet"] == "OverheadWireInfo::'cu_1/0'"
-    assert doc["AssetInfo"]["WireInfo"]["cu_1/0"]["WireInfo.material"] == "WireMaterialKind.copper"
+    copper = doc["AssetInfo"]["WireInfo"]["cu_1/0"]
+    assert copper["WireInfo.material"] == "WireMaterialKind.copper"
+    assert copper["WireInfo.rAC25"] == pytest.approx(0.607 / 1609.344, rel=1e-12)

@@ -844,9 +844,9 @@
   <cim:PhaseImpedanceData rdf:about="9bf1ce84-7bac-42f2-840e-2166957f9f85">
     <cim:PhaseImpedanceData.row>2</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>2</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.0008260734480830174</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.0008370720188902007</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>6.559219111453243e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.0008260508629603117</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.0008370491330629126</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>6.559039780222067e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:WirePosition rdf:about="1d3acbec-04aa-4a30-995b-70c0e7c709d4">
@@ -1076,9 +1076,9 @@
   <cim:PhaseImpedanceData rdf:about="0d00aa35-1d2b-4212-9961-58aca29b302d">
     <cim:PhaseImpedanceData.row>2</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>1</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.00012837879823525758</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.00028527931398744796</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>-1.405546952454266e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.00012837528831623318</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.00028527151435616</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>-1.4055085243333e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:ACLineSegmentPhase rdf:about="5d2b6864-36e7-4b9d-b1e2-6735aa935b75">
@@ -1282,9 +1282,9 @@
   <cim:PhaseImpedanceData rdf:about="834e689b-aa4c-40e8-9df7-d209ed0aea41">
     <cim:PhaseImpedanceData.row>1</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>1</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.0008225936742683155</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.0008431616230659293</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>6.559219111453243e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.0008225711842837827</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.0008431385707468384</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>6.559039780222067e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:Terminal rdf:about="e4dc086a-c231-4893-96d1-9c5a482afbf0">
@@ -1489,10 +1489,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1512,7 +1512,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:RatioTapChanger rdf:about="4edd1651-61c0-49d7-b79a-799849d5d610">
@@ -1751,10 +1751,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.0033832800000000002</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.0046736</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.0005909279762361664</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0006027465357608898</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0006027465357608898</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0006027465357608898</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0005909118200688371</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0006027300564702139</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0006027300564702139</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0006027300564702139</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>165.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1782,10 +1782,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1805,7 +1805,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:OperationalLimitType rdf:about="de95aac9-cbcf-4a5e-81b6-3406cc824a21">
@@ -2515,7 +2515,7 @@
     <cim:IdentifiedObject.name>645646</cim:IdentifiedObject.name>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
-    <cim:Conductor.length>91.40824</cim:Conductor.length>
+    <cim:Conductor.length>91.41073920000001</cim:Conductor.length>
     <cim:ACLineSegment.PerLengthImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:ACLineSegment>
   <cim:OperationalLimitSet rdf:about="24bc4aa1-d405-4561-b74e-6f5f56adedf6">
@@ -2647,10 +2647,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -2670,7 +2670,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:Location rdf:about="d880a133-5567-4d9f-be63-cae42b3840e7">
@@ -3002,10 +3002,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.copper"/>
     <cim:WireInfo.gmr>0.0033924240000000002</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.0046736</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00036978688822201345</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.00037718262598645375</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.00037718262598645375</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.00037718262598645375</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0003697767781255507</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0003771723136880617</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0003771723136880617</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0003771723136880617</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>100.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
