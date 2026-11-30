@@ -312,7 +312,7 @@
               "EnergyConsumer.p": 170000.0,
               "EnergyConsumer.q": 125000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -380,7 +380,7 @@
               "EnergyConsumer.p": 66000.0,
               "EnergyConsumer.q": 38000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -414,7 +414,7 @@
               "EnergyConsumer.p": 68000.0,
               "EnergyConsumer.q": 60000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -448,7 +448,7 @@
               "EnergyConsumer.p": 120000.0,
               "EnergyConsumer.q": 90000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_0.48'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -482,7 +482,7 @@
               "EnergyConsumer.p": 160000.0,
               "EnergyConsumer.q": 110000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_0.48'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -574,7 +574,7 @@
               "EnergyConsumer.p": 128000.0,
               "EnergyConsumer.q": 86000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -608,7 +608,7 @@
               "EnergyConsumer.p": 485000.0,
               "EnergyConsumer.q": 190000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -642,7 +642,7 @@
               "EnergyConsumer.p": 170000.0,
               "EnergyConsumer.q": 80000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -676,7 +676,7 @@
               "EnergyConsumer.p": 120000.0,
               "EnergyConsumer.q": 90000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_0.48'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -710,7 +710,7 @@
               "EnergyConsumer.p": 290000.0,
               "EnergyConsumer.q": 212000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -744,7 +744,7 @@
               "EnergyConsumer.p": 117000.0,
               "EnergyConsumer.q": 68000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -778,7 +778,7 @@
               "EnergyConsumer.p": 17000.0,
               "EnergyConsumer.q": 10000.0,
               "EnergyConsumer.customerCount": 1,
-              "EnergyConsumer.grounded": false,
+              "EnergyConsumer.grounded": true,
               "Equipment.inService": true,
               "ConductingEquipment.BaseVoltage": "BaseVoltage::'BaseV_4.16'",
               "EnergyConsumer.phaseConnection": "PhaseShuntConnectionKind.Y",
@@ -1220,6 +1220,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.A",
                   "ACLineSegmentPhase.sequenceNumber": 1,
                   "PowerSystemResource.AssetDatasheet": "TapeShieldCableInfo::'bc2357c5-7e67-4c85-a844-6149233ae67d'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "5bf52973-4aff-4fa3-a730-71746acd1a3e",
+                  "IdentifiedObject.name": "684652_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 2,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'2600cd0f-ef80-4902-9cff-ffab368a8e08'"
                 }
               ]
             },
@@ -1268,6 +1276,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.B",
                   "ACLineSegmentPhase.sequenceNumber": 2,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a4cfa3a2-00d2-4f72-892a-d6c20f735b40'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "ce0c5f34-a5c0-4e18-a285-bc1549a0abee",
+                  "IdentifiedObject.name": "632645_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 3,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'b7848d02-51de-466c-9ebe-ac89f0b8eafa'"
                 }
               ]
             },
@@ -1324,6 +1340,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 3,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'fc0d1905-e143-4101-88a4-efe35144dba2'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "1867c0e6-501d-4f48-b9c4-396e6b8a7556",
+                  "IdentifiedObject.name": "632633_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 4,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a74b22ca-7b4d-46bb-8780-68c844f7cc96'"
                 }
               ]
             },
@@ -1364,6 +1388,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 1,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'2be12ec1-12c8-4dd2-81a0-228325bc7525'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "06a3e105-eae1-40b0-bdf8-55a384a2fd5f",
+                  "IdentifiedObject.name": "684611_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 2,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'b7848d02-51de-466c-9ebe-ac89f0b8eafa'"
                 }
               ]
             },
@@ -1457,6 +1489,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 2,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'b7a248d3-c790-43ee-85fc-021677b79395'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "50878af3-5269-4f67-b436-673b2ba340a2",
+                  "IdentifiedObject.name": "671684_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 3,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'b7848d02-51de-466c-9ebe-ac89f0b8eafa'"
                 }
               ]
             },
@@ -1513,6 +1553,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 3,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'621379a5-8ae1-49cb-920c-5abbc26e2911'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "dc6f44cf-119e-4a0f-8631-703124a0ca58",
+                  "IdentifiedObject.name": "650632_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 4,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a74b22ca-7b4d-46bb-8780-68c844f7cc96'"
                 }
               ]
             },
@@ -1569,6 +1617,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 3,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'222c812c-8a3d-4c50-90c4-b2ec1234260a'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "58fecac1-80c8-4c15-bb2b-129be8365dd8",
+                  "IdentifiedObject.name": "632670_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 4,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a74b22ca-7b4d-46bb-8780-68c844f7cc96'"
                 }
               ]
             },
@@ -1681,6 +1737,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 3,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'5a0671b1-adf2-4f18-8ac1-5d9ace028005'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "bcd980e4-8731-4f5c-9b87-2f94411f3f0e",
+                  "IdentifiedObject.name": "671680_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 4,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a74b22ca-7b4d-46bb-8780-68c844f7cc96'"
                 }
               ]
             },
@@ -1737,6 +1801,14 @@
                   "ACLineSegmentPhase.phase": "SinglePhaseKind.C",
                   "ACLineSegmentPhase.sequenceNumber": 3,
                   "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'ee202cc5-04c1-4779-90d6-eb84af466430'"
+                },
+                {
+                  "Ravens.cimObjectType": "ACLineSegmentPhase",
+                  "IdentifiedObject.mRID": "e72b8713-3065-40d1-87a8-577d14a0c393",
+                  "IdentifiedObject.name": "670671_N",
+                  "ACLineSegmentPhase.phase": "SinglePhaseKind.N",
+                  "ACLineSegmentPhase.sequenceNumber": 4,
+                  "PowerSystemResource.AssetDatasheet": "OverheadWireInfo::'a74b22ca-7b4d-46bb-8780-68c844f7cc96'"
                 }
               ]
             }
@@ -2912,6 +2984,23 @@
         "TapeShieldCableInfo.tapeThickness": 0.000127,
         "CableInfo.shieldMaterial": "CableShieldMaterialKind.copper",
         "CableInfo.sheathAsNeutral": true
+      },
+      "2600cd0f-ef80-4902-9cff-ffab368a8e08": {
+        "Ravens.cimObjectType": "OverheadWireInfo",
+        "IdentifiedObject.mRID": "2600cd0f-ef80-4902-9cff-ffab368a8e08",
+        "IdentifiedObject.name": "cu_1/0",
+        "WireInfo.sizeDescription": "cu_1/0",
+        "WireInfo.material": "WireMaterialKind.copper",
+        "WireInfo.gmr": 0.0033924240000000002,
+        "WireInfo.radius": 0.0046736,
+        "WireInfo.rDC20": 0.00036978688822201345,
+        "WireInfo.rAC25": 0.00037718262598645375,
+        "WireInfo.rAC50": 0.00037718262598645375,
+        "WireInfo.rAC75": 0.00037718262598645375,
+        "WireInfo.ratedCurrent": 100.0,
+        "WireInfo.strandCount": 0,
+        "WireInfo.coreStrandCount": 0,
+        "WireInfo.coreRadius": 0.0
       }
     },
     "SwitchInfo": {
