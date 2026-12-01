@@ -844,9 +844,9 @@
   <cim:PhaseImpedanceData rdf:about="9bf1ce84-7bac-42f2-840e-2166957f9f85">
     <cim:PhaseImpedanceData.row>2</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>2</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.0008260734480830174</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.0008370720188902007</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>6.559219111453243e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.0008260508629603117</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.0008370491330629126</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>6.559039780222067e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:WirePosition rdf:about="1d3acbec-04aa-4a30-995b-70c0e7c709d4">
@@ -1076,9 +1076,9 @@
   <cim:PhaseImpedanceData rdf:about="0d00aa35-1d2b-4212-9961-58aca29b302d">
     <cim:PhaseImpedanceData.row>2</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>1</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.00012837879823525758</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.00028527931398744796</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>-1.405546952454266e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.00012837528831623318</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.00028527151435616</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>-1.4055085243333e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:ACLineSegmentPhase rdf:about="5d2b6864-36e7-4b9d-b1e2-6735aa935b75">
@@ -1282,9 +1282,9 @@
   <cim:PhaseImpedanceData rdf:about="834e689b-aa4c-40e8-9df7-d209ed0aea41">
     <cim:PhaseImpedanceData.row>1</cim:PhaseImpedanceData.row>
     <cim:PhaseImpedanceData.column>1</cim:PhaseImpedanceData.column>
-    <cim:PhaseImpedanceData.r>0.0008225936742683155</cim:PhaseImpedanceData.r>
-    <cim:PhaseImpedanceData.x>0.0008431616230659293</cim:PhaseImpedanceData.x>
-    <cim:PhaseImpedanceData.b>6.559219111453243e-10</cim:PhaseImpedanceData.b>
+    <cim:PhaseImpedanceData.r>0.0008225711842837827</cim:PhaseImpedanceData.r>
+    <cim:PhaseImpedanceData.x>0.0008431385707468384</cim:PhaseImpedanceData.x>
+    <cim:PhaseImpedanceData.b>6.559039780222067e-10</cim:PhaseImpedanceData.b>
     <cim:PhaseImpedanceData.PhaseImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:PhaseImpedanceData>
   <cim:Terminal rdf:about="e4dc086a-c231-4893-96d1-9c5a482afbf0">
@@ -1489,10 +1489,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1512,7 +1512,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:RatioTapChanger rdf:about="4edd1651-61c0-49d7-b79a-799849d5d610">
@@ -1598,7 +1598,7 @@
     <cim:EnergyConsumer.p>120000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>90000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="629f02f7-0123-4c9c-bcdd-24265d186d84"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1610,7 +1610,7 @@
     <cim:EnergyConsumer.p>117000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>68000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1636,7 +1636,7 @@
     <cim:EnergyConsumer.p>128000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>86000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1648,7 +1648,7 @@
     <cim:EnergyConsumer.p>17000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>10000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1676,7 +1676,7 @@
     <cim:EnergyConsumer.p>120000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>90000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="629f02f7-0123-4c9c-bcdd-24265d186d84"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1711,7 +1711,7 @@
     <cim:EnergyConsumer.p>485000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>190000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -1751,10 +1751,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.0033832800000000002</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.0046736</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.0005909279762361664</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0006027465357608898</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0006027465357608898</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0006027465357608898</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0005909118200688371</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0006027300564702139</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0006027300564702139</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0006027300564702139</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>165.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1782,10 +1782,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -1805,7 +1805,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:OperationalLimitType rdf:about="de95aac9-cbcf-4a5e-81b6-3406cc824a21">
@@ -1957,7 +1957,7 @@
     <cim:EnergyConsumer.p>170000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>125000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2149,7 +2149,7 @@
     <cim:EnergyConsumer.p>68000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>60000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2360,7 +2360,7 @@
     <cim:EnergyConsumer.p>170000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>80000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2515,7 +2515,7 @@
     <cim:IdentifiedObject.name>645646</cim:IdentifiedObject.name>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
-    <cim:Conductor.length>91.40824</cim:Conductor.length>
+    <cim:Conductor.length>91.41073920000001</cim:Conductor.length>
     <cim:ACLineSegment.PerLengthImpedance rdf:resource="2be4ef5e-b283-4628-8d41-db35492d39db"/>
   </cim:ACLineSegment>
   <cim:OperationalLimitSet rdf:about="24bc4aa1-d405-4561-b74e-6f5f56adedf6">
@@ -2647,10 +2647,10 @@
     <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.other"/>
     <cim:WireInfo.gmr>0.00521208</cim:WireInfo.gmr>
     <cim:WireInfo.radius>0.007200899999999999</cim:WireInfo.radius>
-    <cim:WireInfo.rDC20>0.00024977368067714253</cim:WireInfo.rDC20>
-    <cim:WireInfo.rAC25>0.0002547691542906854</cim:WireInfo.rAC25>
-    <cim:WireInfo.rAC50>0.0002547691542906854</cim:WireInfo.rAC50>
-    <cim:WireInfo.rAC75>0.0002547691542906854</cim:WireInfo.rAC75>
+    <cim:WireInfo.rDC20>0.0002497668517816734</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0002547621888173069</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0002547621888173069</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0002547621888173069</cim:WireInfo.rAC75>
     <cim:WireInfo.ratedCurrent>260.0</cim:WireInfo.ratedCurrent>
     <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
     <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
@@ -2670,7 +2670,7 @@
     <cim:ConcentricNeutralCableInfo.diameterOverNeutral>0.032765999999999997</cim:ConcentricNeutralCableInfo.diameterOverNeutral>
     <cim:ConcentricNeutralCableInfo.neutralStrandRadius>0.0008140700000000001</cim:ConcentricNeutralCableInfo.neutralStrandRadius>
     <cim:ConcentricNeutralCableInfo.neutralStrandGmr>0.000633984</cim:ConcentricNeutralCableInfo.neutralStrandGmr>
-    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241409308394954</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
+    <cim:ConcentricNeutralCableInfo.neutralStrandRDC20>0.009241156645192077</cim:ConcentricNeutralCableInfo.neutralStrandRDC20>
     <cim:ConcentricNeutralCableInfo.neutralStrandCount>13</cim:ConcentricNeutralCableInfo.neutralStrandCount>
   </cim:ConcentricNeutralCableInfo>
   <cim:Location rdf:about="d880a133-5567-4d9f-be63-cae42b3840e7">
@@ -2739,7 +2739,7 @@
     <cim:EnergyConsumer.p>160000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>110000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="629f02f7-0123-4c9c-bcdd-24265d186d84"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2751,7 +2751,7 @@
     <cim:EnergyConsumer.p>66000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>38000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2867,7 +2867,7 @@
     <cim:EnergyConsumer.p>290000.0</cim:EnergyConsumer.p>
     <cim:EnergyConsumer.q>212000.0</cim:EnergyConsumer.q>
     <cim:EnergyConsumer.customerCount>1</cim:EnergyConsumer.customerCount>
-    <cim:EnergyConsumer.grounded>false</cim:EnergyConsumer.grounded>
+    <cim:EnergyConsumer.grounded>true</cim:EnergyConsumer.grounded>
     <cim:Equipment.inService>true</cim:Equipment.inService>
     <cim:ConductingEquipment.BaseVoltage rdf:resource="db4a6e5a-ad88-4de5-bd85-1d781d490159"/>
     <cim:EnergyConsumer.phaseConnection rdf:resource="http://iec.ch/TC57/CIM100#PhaseShuntConnectionKind.Y"/>
@@ -2931,4 +2931,92 @@
     <cim:IdentifiedObject.mRID>cc8b6937-fe3f-4540-9538-3b530147efd8</cim:IdentifiedObject.mRID>
     <cim:IdentifiedObject.name>sourcebus</cim:IdentifiedObject.name>
   </cim:ConnectivityNode>
+  <cim:ACLineSegmentPhase rdf:about="1867c0e6-501d-4f48-b9c4-396e6b8a7556">
+    <cim:IdentifiedObject.mRID>1867c0e6-501d-4f48-b9c4-396e6b8a7556</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>632633_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>4</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="8498b841-26c3-44f8-bb99-e247651c7e2f"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="a74b22ca-7b4d-46bb-8780-68c844f7cc96"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="ce0c5f34-a5c0-4e18-a285-bc1549a0abee">
+    <cim:IdentifiedObject.mRID>ce0c5f34-a5c0-4e18-a285-bc1549a0abee</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>632645_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="f261d8ae-8fbf-43e4-b547-548c0bc6ecc1"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="b7848d02-51de-466c-9ebe-ac89f0b8eafa"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="58fecac1-80c8-4c15-bb2b-129be8365dd8">
+    <cim:IdentifiedObject.mRID>58fecac1-80c8-4c15-bb2b-129be8365dd8</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>632670_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>4</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="f7108fd5-5b65-463a-a5e9-9d7eaa91b0af"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="a74b22ca-7b4d-46bb-8780-68c844f7cc96"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="dc6f44cf-119e-4a0f-8631-703124a0ca58">
+    <cim:IdentifiedObject.mRID>dc6f44cf-119e-4a0f-8631-703124a0ca58</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>650632_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>4</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="c33682b6-6bff-46b3-90de-7b5f8a8423c5"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="a74b22ca-7b4d-46bb-8780-68c844f7cc96"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="e72b8713-3065-40d1-87a8-577d14a0c393">
+    <cim:IdentifiedObject.mRID>e72b8713-3065-40d1-87a8-577d14a0c393</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>670671_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>4</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="706fbf9d-adae-4709-9cf9-641271a65264"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="a74b22ca-7b4d-46bb-8780-68c844f7cc96"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="bcd980e4-8731-4f5c-9b87-2f94411f3f0e">
+    <cim:IdentifiedObject.mRID>bcd980e4-8731-4f5c-9b87-2f94411f3f0e</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>671680_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>4</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="327ed3b1-e6c0-4eb3-9f1f-98b294a73684"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="a74b22ca-7b4d-46bb-8780-68c844f7cc96"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="50878af3-5269-4f67-b436-673b2ba340a2">
+    <cim:IdentifiedObject.mRID>50878af3-5269-4f67-b436-673b2ba340a2</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>671684_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>3</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="f74aeca7-ba0d-4c06-bd24-8e294f2329a1"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="b7848d02-51de-466c-9ebe-ac89f0b8eafa"/>
+  </cim:ACLineSegmentPhase>
+  <cim:ACLineSegmentPhase rdf:about="06a3e105-eae1-40b0-bdf8-55a384a2fd5f">
+    <cim:IdentifiedObject.mRID>06a3e105-eae1-40b0-bdf8-55a384a2fd5f</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>684611_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="b228183d-bf27-467d-8699-a04027fa3593"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="b7848d02-51de-466c-9ebe-ac89f0b8eafa"/>
+  </cim:ACLineSegmentPhase>
+  <cim:OverheadWireInfo rdf:about="2600cd0f-ef80-4902-9cff-ffab368a8e08">
+    <cim:IdentifiedObject.mRID>2600cd0f-ef80-4902-9cff-ffab368a8e08</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>cu_1/0</cim:IdentifiedObject.name>
+    <cim:WireInfo.sizeDescription>cu_1/0</cim:WireInfo.sizeDescription>
+    <cim:WireInfo.material rdf:resource="http://iec.ch/TC57/CIM100#WireMaterialKind.copper"/>
+    <cim:WireInfo.gmr>0.0033924240000000002</cim:WireInfo.gmr>
+    <cim:WireInfo.radius>0.0046736</cim:WireInfo.radius>
+    <cim:WireInfo.rDC20>0.0003697767781255507</cim:WireInfo.rDC20>
+    <cim:WireInfo.rAC25>0.0003771723136880617</cim:WireInfo.rAC25>
+    <cim:WireInfo.rAC50>0.0003771723136880617</cim:WireInfo.rAC50>
+    <cim:WireInfo.rAC75>0.0003771723136880617</cim:WireInfo.rAC75>
+    <cim:WireInfo.ratedCurrent>100.0</cim:WireInfo.ratedCurrent>
+    <cim:WireInfo.strandCount>0</cim:WireInfo.strandCount>
+    <cim:WireInfo.coreStrandCount>0</cim:WireInfo.coreStrandCount>
+    <cim:WireInfo.coreRadius>0.0</cim:WireInfo.coreRadius>
+  </cim:OverheadWireInfo>
+  <cim:ACLineSegmentPhase rdf:about="5bf52973-4aff-4fa3-a730-71746acd1a3e">
+    <cim:IdentifiedObject.mRID>5bf52973-4aff-4fa3-a730-71746acd1a3e</cim:IdentifiedObject.mRID>
+    <cim:IdentifiedObject.name>684652_N</cim:IdentifiedObject.name>
+    <cim:ACLineSegmentPhase.phase rdf:resource="http://iec.ch/TC57/CIM100#SinglePhaseKind.N"/>
+    <cim:ACLineSegmentPhase.sequenceNumber>2</cim:ACLineSegmentPhase.sequenceNumber>
+    <cim:ACLineSegmentPhase.ACLineSegment rdf:resource="68cc7152-2308-4a83-9e6d-249a96f9f3ea"/>
+    <cim:PowerSystemResource.AssetDatasheet rdf:resource="2600cd0f-ef80-4902-9cff-ffab368a8e08"/>
+  </cim:ACLineSegmentPhase>
 </rdf:RDF>

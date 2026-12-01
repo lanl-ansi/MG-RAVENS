@@ -29,7 +29,7 @@ class TestLoadObj(ctypes.Structure):
 
 ffi = cffi.FFI()
 
-unit_conversion: dict[str, float] = {"mi": 1609.3, "kft": 304.8, "km": 1000.0, "m": 1.0, "ft": 0.3048, "in": 0.0254, "cm": 0.01, "mm": 0.001}
+unit_conversion: dict[str, float] = {"mi": 1609.344, "kft": 304.8, "km": 1000.0, "m": 1.0, "ft": 0.3048, "in": 0.0254, "cm": 0.01, "mm": 0.001}
 
 
 def interp_phasecode(phasecode: str) -> list[str]:
@@ -120,7 +120,7 @@ def parse_ordered_phase_str(bus: str, n_phases: int, kv_base: float | None = Non
             is_secondary = True
 
     if bus.count(".") == 0:
-        return "ABC"
+        return "ABCN"[:n_phases]
     else:
         phases = bus.split(".", 1)[-1]
         if is_secondary:
@@ -354,14 +354,13 @@ class DssExport(RDFGraph):
         return bus.split(".", 1)[0]
 
     @staticmethod
-    def _is_grounded(buses: list[str], is_delta: bool) -> bool:
-        is_grounded = False
-        if not is_delta:
-            for bus in buses:
-                if ".0" in bus:
-                    is_grounded = True
-
-        return is_grounded
+    def _load_neutral_is_grounded(load: altdss.Load) -> bool:
+        if load.Conn != 0:  # Delta loads have no neutral.
+            return False
+        # A wye load's last conductor defaults to node 0. Use the bus
+        # specification so disabled loads, too, retain their connection.
+        nodes = load.Bus1.split(".")[1:]
+        return len(nodes) <= load.Phases or int(nodes[load.Phases] or "0") == 0
 
     @staticmethod
     def _fix_phases(phases: str) -> str | list[str]:
@@ -587,6 +586,7 @@ class DssExport(RDFGraph):
         self._add_BaseVoltage(node, line.Bus1)
 
         wires = [None for i in range(line.NumConductors())]
+        phase_wires = len(wires)
         if line.LineCode is not None:
             units = line.Units_str if line.Units_str != "none" else line.LineCode.Units_str
             self.add_triple(node, "Conductor.length", line.Length * self._to_meters(units))
@@ -596,10 +596,12 @@ class DssExport(RDFGraph):
             self.add_triple(node, "Conductor.length", line.Length * self._to_meters(line.Units_str))
             self._add_WireSpacingInfo(node, line.Geometry)
             wires = line.Geometry.Conductors
+            phase_wires = line.Geometry.NPhases
         elif line.Spacing is not None:
             self.add_triple(node, "Conductor.length", line.Length * self._to_meters(line.Units_str))
             self._add_WireSpacingInfo(node, line.Spacing)
             wires = line.Conductors
+            phase_wires = line.Spacing.NPhases
         else:
             print(f"Line '{line.Name}' does not have a LineCode, Geometry, or Spacing. Units, if not in meters, might produce incorrect results.")
             units = line.Units_str
@@ -607,24 +609,23 @@ class DssExport(RDFGraph):
             uri = self._add_PerLengthPhaseImedance(line, name=f"{line.Name}_PUZ", nphases=line.NumPhases(), units=units)
             self.add_triple(node, "ACLineSegment.PerLengthImpedance", uri)
 
-        phases = parse_ordered_phase_str(line.Bus1, line.Phases)
-        if phases == "s12":
-            for seq, phase in enumerate(["s1", "s2"]):
-                self._add_ACLineSegmentPhase(node, line, phase, seq + 1, wire=wires[seq])
-        elif phases.startswith("s"):
-            for seq, phase in enumerate([phases]):
-                self._add_ACLineSegmentPhase(node, line, phase, seq + 1, wire=wires[seq])
-        else:
-            for seq, phase in enumerate([ph for ph in phases]):
-                self._add_ACLineSegmentPhase(node, line, phase, seq + 1, wire=wires[seq])
+        phases = self._fix_phases(parse_ordered_phase_str(line.Bus1, line.Phases))
+        for seq, phase in enumerate(phases[:phase_wires]):
+            self._add_ACLineSegmentPhase(node, line, phase, seq + 1, wire=wires[seq])
+
+        # Geometry and spacing list each physical neutral after the phase
+        # wires, even when OpenDSS reduces it out of the terminal model.
+        for seq in range(phase_wires, len(wires)):
+            name = f"{line.Name}_N{seq - phase_wires + 1}" if seq > phase_wires else None
+            self._add_ACLineSegmentPhase(node, line, "N", seq + 1, wire=wires[seq], name=name)
 
         for i, bus in enumerate([line.Bus1, line.Bus2]):
             terminal_uri = self._add_Terminal(node, line, bus=self._parse_busname(bus), n_terminal=i + 1, phases=parse_ordered_phase_str(bus, line.Phases))
             self.terminal_map[(type(line), line.Name, i + 1)] = terminal_uri
             self._add_OperationalLimitSet(terminal_uri, "Current", normal_value=line.NormAmps, norm_max=line.NormAmps, emerg_max=line.EmergAmps)
 
-    def _add_ACLineSegmentPhase(self, aclinesegment_uri: URIRef, line: altdss.Line, phase: str, sequence: int, wire: altdss.WireData | altdss.CNData | altdss.TSData | None = None):
-        node = self.build_cim_obj("ACLineSegmentPhase", name=f"{line.Name}_{phase}")
+    def _add_ACLineSegmentPhase(self, aclinesegment_uri: URIRef, line: altdss.Line, phase: str, sequence: int, wire: altdss.WireData | altdss.CNData | altdss.TSData | None = None, name: str | None = None):
+        node = self.build_cim_obj("ACLineSegmentPhase", name=name or f"{line.Name}_{phase}")
         self.add_triple(node, "ACLineSegmentPhase.phase", self.cim[f"SinglePhaseKind.{phase}"])
         self.add_triple(node, "ACLineSegmentPhase.sequenceNumber", sequence)
         self.add_triple(node, "ACLineSegmentPhase.ACLineSegment", aclinesegment_uri)
@@ -796,7 +797,7 @@ class DssExport(RDFGraph):
         self.add_triple(node, "EnergyConsumer.p", kW * 1000.0)
         self.add_triple(node, "EnergyConsumer.q", kvar * 1000.0)
         self.add_triple(node, "EnergyConsumer.customerCount", load.NumCust)
-        self.add_triple(node, "EnergyConsumer.grounded", self._is_grounded([load.Bus1], load.Conn != 0))
+        self.add_triple(node, "EnergyConsumer.grounded", self._load_neutral_is_grounded(load))
         self.add_triple(node, "Equipment.inService", load.Enabled)
         self.add_triple(node, "PowerSystemResource.Location", self._add_Location(f"Energysource.{load.Name}_Location", [self.dss.Bus[self._parse_busname(load.Bus1)].X], [self.dss.Bus[self._parse_busname(load.Bus1)].Y]))
         self.add_triple(node, "Equipment.EquipmentContainer", self.equipment_container)
